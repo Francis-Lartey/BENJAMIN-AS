@@ -1,0 +1,26 @@
+:root {
+--bg:#0cc9d6;
+}
+
+.welcomeourtoFramokServices{
+    color: blue;
+    text-align: center;
+    font-size: 2.5rem;
+    margin: auto;
+
+}
+
+.body{
+background-color: antiquewhite;
+line-height: normal;
+width: auto;
+max-height: max-content;
+}
+
+.head{
+    background-color: var(--bg);
+background-attachment: fixed;
+border-radius: 20;
+border: 2px #000000;
+padding: 10px;
+}
